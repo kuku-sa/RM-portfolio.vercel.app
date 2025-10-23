@@ -1,38 +1,158 @@
-.App {
-  text-align: center;
+body {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  background: #f7f7f9;
+  margin: 0;
+  color: #222;
+}
+/* Button */
+.button {
+  background: #395886;
+  color: #fff;
+  padding: 0.7rem 1.8rem;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.button:hover {
+  background: #ea5455;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Animate section entry */
+.section {
+  animation: fadeInUp 0.7s both;
+  background: linear-gradient(0deg, #f7f7f9 85%, #eaf5fb 100%);
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 12px #dde6fa36;
+  border-bottom: 1px solid #eee;
+}
+@keyframes fadeInUp {
+  0% { transform: translateY(40px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Project Card */
+.project {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(80,80,104,0.12);
+  padding: 1.5rem;
+  margin: 0.5rem 0;
+  transition: transform 0.24s, box-shadow 0.24s;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+.project:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 32px rgba(80,80,104,0.22);
+  cursor: pointer;
+  background: #f2f8fd;
+}
+.project-img {
+  width: 100%;
+  max-width: 320px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(80,80,104,0.10);
+  margin-bottom: 1rem;
+  transition: box-shadow 0.18s;
+}
+.project:hover .project-img {
+  box-shadow: 0 6px 24px rgba(80,80,104,0.19);
+}
+.project h3 {
+  color: #395886;
+  font-size: 1.3rem;
+  margin: 0.6rem 0 0.3rem 0;
+}
+.project p {
+  color: #222b;
+  margin-bottom: 0.5rem;
+}
+.project span {
+  font-size: 0.95rem;
+  color: #6c7ab7;
+  background: #eef6ff;
+  padding: 0.15rem 0.8rem;
+  border-radius: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Projects Grid */
+.project-list {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  margin-bottom: 2rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Skills section */
+.skills-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Main container */
+.portfolio {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 0 16px #eee;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #395886 70%, #234ecb 100%);
+  color: #fff;
+  padding: 1rem;
+  box-shadow: 0 2px 10px #dde6fa;
+  border-radius: 0 0 18px 18px;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+}
+.navbar a:hover {
+  background: #fff;
+  color: #395886;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.15rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+/* Home section header */
+.home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+  background: #395886;
+  color: #fff;
+  border-radius: 9px;
+  padding: 1.2rem 0;
+  text-align: center;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px #dde6fa;
+  margin-top: 2rem;
 }
